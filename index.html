@@ -1,0 +1,18 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catering Order Planner</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Catering Order Planner</h1><p>Saffron Table Catering — plan every event by guest count, package, and deposit: what it costs, what is already paid, and how much food to prep.</p></div>
+<div class="actions"><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Upcoming events</span><strong id="statEvents">–</strong></div>
+<div class="card"><span>Guests to serve</span><strong id="statGuests">–</strong></div>
+<div class="card"><span>Expected revenue</span><strong id="statRevenue">–</strong></div>
+<div class="card"><span>Balance still due</span><strong id="statBalance">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search client, event, or venue…"></section>
+<main>
+<section class="panel"><h2>Events on the calendar</h2><p class="meta" id="listMeta"></p><div id="list"></div></section>
+<section><aside class="panel"><h2 id="detailTitle">Event detail</h2><div id="detail"></div><p id="note" class="note"></p></aside>
+<aside class="panel"><h2>How to use it</h2><p class="meta">Pick an event to see the full quote: guests × package price, add-ons, deposit paid, and balance due. Add 10 guests and the total, per-guest cost, and prep plan (mains, drinks, desserts) update instantly. Move events from Inquiry to Confirmed, Preparing, and Delivered as bookings firm up.</p></aside></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
